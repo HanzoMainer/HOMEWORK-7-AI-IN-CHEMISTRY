@@ -1,0 +1,22 @@
+[
+  {"id":"M01","smiles":"CCO","expected_valid":true,"reference_identity":"ethanol"},
+  {"id":"M02","smiles":"OCC","expected_valid":true,"reference_identity":"ethanol"},
+  {"id":"M03","smiles":"CCO","expected_valid":true,"reference_identity":"ethanol"},
+  {"id":"M04","smiles":"C1=CC=CC=C1","expected_valid":true,"reference_identity":"benzene"},
+  {"id":"M05","smiles":"c1ccccc1","expected_valid":true,"reference_identity":"benzene"},
+  {"id":"M06","smiles":"CC(=O)O","expected_valid":true,"reference_identity":"acetic_acid"},
+  {"id":"M07","smiles":"OC=O","expected_valid":true,"reference_identity":"formic_acid"},
+  {"id":"M08","smiles":"CC(C)=O","expected_valid":true,"reference_identity":"acetone"},
+  {"id":"M09","smiles":"CC(=O)C","expected_valid":true,"reference_identity":"acetone"},
+  {"id":"M10","smiles":"CCOC","expected_valid":true,"reference_identity":"ethyl_methyl_ether"},
+  {"id":"M11","smiles":"COCC","expected_valid":true,"reference_identity":"ethyl_methyl_ether"},
+  {"id":"M12","smiles":"CCN","expected_valid":true,"reference_identity":"ethylamine"},
+  {"id":"M13","smiles":"N#N","expected_valid":true,"reference_identity":"nitrogen"},
+  {"id":"M14","smiles":"C1CC","expected_valid":false,"reference_identity":null},
+  {"id":"M15","smiles":"not_smiles","expected_valid":false,"reference_identity":null},
+  {"id":"M16","smiles":"C(C","expected_valid":false,"reference_identity":null},
+  {"id":"M17","smiles":"C=(","expected_valid":false,"reference_identity":null},
+  {"id":"M18","smiles":"C[C@H](N)C(=O)O","expected_valid":true,"reference_identity":"l_alanine"},
+  {"id":"M19","smiles":"N[C@@H](C)C(=O)O","expected_valid":true,"reference_identity":"l_alanine"},
+  {"id":"M20","smiles":"C[C@@H](N)C(=O)O","expected_valid":true,"reference_identity":"d_alanine"}
+]

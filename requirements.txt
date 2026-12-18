@@ -1,0 +1,7 @@
+rdkit>=2025.9.4
+langchain>=1.0.0,<2.0.0
+langchain-openai>=1.0.0,<2.0.0
+python-dotenv>=1.0.0
+httpx>=0.27.0
+# Optional: used for approximate token counts when the provider does not expose usage.
+tiktoken>=0.8.0
